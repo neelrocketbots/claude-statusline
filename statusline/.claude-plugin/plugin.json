@@ -1,0 +1,15 @@
+{
+  "name": "statusline",
+  "version": "0.1.0",
+  "description": "Three-row status line drawn by the engine: path and git, model, context and prompt cache, rate limits or API spend.",
+  "author": {
+    "name": "Neel Singh"
+  },
+  "license": "Apache-2.0",
+  "types": "./types/index.d.ts",
+  "network": {
+    "hosts": [
+      "api.anthropic.com"
+    ]
+  }
+}

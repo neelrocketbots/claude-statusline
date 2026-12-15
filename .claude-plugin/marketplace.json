@@ -1,0 +1,12 @@
+{
+  "name": "claude-statusline",
+  "owner": {
+    "name": "Neel Singh"
+  },
+  "plugins": [
+    {
+      "name": "statusline",
+      "source": "./statusline"
+    }
+  ]
+}
