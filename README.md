@@ -2,7 +2,7 @@
 
 [![ci](https://github.com/neelrocketbots/claude-statusline/actions/workflows/ci.yml/badge.svg)](https://github.com/neelrocketbots/claude-statusline/actions/workflows/ci.yml)
 
-A status line for [Claude Code](https://claude.com/claude-code), written as a mod: the engine draws it and pushes it the figures, in place of a `statusLine` shell command re-run on a timer.
+A status line for [Claude Code](https://claude.com/claude-code), written as a mod: the engine draws it and pushes it the figures.
 
 ![The status line on a subscription: path and branch, model with context and cache, three rate-limit bars](docs/images/subscription.svg)
 
